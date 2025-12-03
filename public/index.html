@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>RealTime Chat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>💬 Chat App</h2>
+
+            <input id="username" placeholder="Your Name" />
+            <input id="room" placeholder="Room Name" />
+            <button id="joinBtn">Join Chat</button>
+
+            <h3>Online Users</h3>
+            <ul id="usersList"></ul>
+        </aside>
+
+        <!-- Chat Area -->
+        <section class="chat-area">
+            <div id="messages" class="messages"></div>
+            <div id="typing" class="typing"></div>
+
+            <form id="messageForm" class="chat-input">
+                <input id="msgInput" placeholder="Type your message..." />
+                <button>➤</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+
+</body>
+
+</html>
